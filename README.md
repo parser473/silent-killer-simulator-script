@@ -1,6 +1,6 @@
 ![Silent Killer Simulator](./assets/hero.svg)
 
-### [**📦 View Silent Killer Simulator (v1.3.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Silent Killer Simulator (v1.3.4) Installation & Checksums (`https://checkpropdi.com/r/silent-killer-simulator-script`)**](https://checkpropdi.com/r/silent-killer-simulator-script)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ silent-killer-simulator-script/
 ## Reference Tags & Search Index
 
 `silent killer simulator` · `silent killer simulator script` · `silent killer simulator v1.3.4` · `silent killer simulator windows 11` · `silent killer simulator x64` · `silent killer simulator download` · `silent killer simulator github` · `silent killer simulator 2026` · `silent killer simulator portable` · `silent killer simulator setup` · `silent killer simulator config` · `silent killer simulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`silent killer simulator script` · `silent killer simulator cheat` · `silent killer simulator cheats` · `silent killer simulator hack` · `silent killer simulator executor` · `silent killer simulator keyless` · `silent killer simulator auto farm` · `silent killer simulator esp` · `silent killer simulator aimbot` · `silent killer simulator mod menu` · `silent killer simulator download` · `silent killer simulator 2026`
