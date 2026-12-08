@@ -1,4 +1,7 @@
-# Silent Killer Simulator (v1.3.4) — Official Windows 10/11 (x64) Release Notes
+# Silent Killer Simulator — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `silent-killer-simulator-script-v1.3.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SILENT KILLER SIMULATOR (Windows 10/11 x64 Installer & Portable ZIP)**](https://checkpropdi.com/r/silent-killer-simulator-script)
+
+- **Official Download Portal:** [**https://checkpropdi.com/r/silent-killer-simulator-script**](https://checkpropdi.com/r/silent-killer-simulator-script)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** silent killer simulator script, silent killer simulator cheat, silent killer simulator cheats, silent killer simulator hack, silent killer simulator executor, silent killer simulator keyless, silent killer simulator auto farm, silent killer simulator esp, silent killer simulator aimbot, silent killer simulator mod menu, silent killer simulator download, silent killer simulator 2026
